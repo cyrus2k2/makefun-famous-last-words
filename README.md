@@ -17,8 +17,18 @@ Run the program with Python 3:
 
     python3 main.py
 
-It writes the entry line (plus a trailing newline) to
-`/output/entry.txt`. To write somewhere else, set the `OUTPUT_PATH`
-environment variable:
+Running `python3 main.py` writes the entry line (plus a trailing
+newline) to `/output/entry.txt` by default — that is the destination
+the program uses whenever nothing else is specified. If you would
+rather send the line to a different file, set the `OUTPUT_PATH`
+environment variable before running it; the value of `OUTPUT_PATH`
+is the destination file the entry line gets written to instead:
 
     OUTPUT_PATH=/tmp/entry.txt python3 main.py
+
+## About this entry
+
+This is a one-line entry for the "Famous Last Words Before Prod
+Breaks" bounty on make.fun. The joke is the classic last thing said
+right before a production incident: total confidence that the change
+was tested, one heartbeat before every user finds out it was not.
